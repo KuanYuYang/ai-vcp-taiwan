@@ -1,8 +1,8 @@
 {
-  "signals": 190,
-  "stocks_scanned": 1971,
+  "signals": 191,
+  "stocks_scanned": 1972,
   "missing_history_files": 0,
-  "elapsed_seconds": 8.5,
+  "elapsed_seconds": 11.2,
   "cost_assumption_pct": 0.785,
   "fee_tax_pct": 0.585,
   "slippage_pct": 0.2,
