@@ -1,4 +1,4 @@
-# AI-VCP Taiwan — 20261130
+# AI-VCP Taiwan — 20261202
 
 - Stocks evaluated: **1979**
 - Confirmed VCP breakouts: **0**
