@@ -1,15 +1,15 @@
 # AI-VCP historical event study
 
-- Signals: **197**
+- Signals: **198**
 - Stocks scanned: **1972**
-- Elapsed: **9.2 seconds**
+- Elapsed: **8.4 seconds**
 - Estimated round-trip cost: **0.785%**
 - Entry: next trading session open. Exit: close after the stated horizon.
 - This is an event study, not a portfolio backtest; survivorship bias remains.
 
 |   horizon_days |   trades |   win_rate_pct |   avg_net_return_pct |   median_net_return_pct |
 |---------------:|---------:|---------------:|---------------------:|------------------------:|
-|              5 |      197 |          37.56 |                -0.89 |                   -2.9  |
-|             10 |      197 |          42.64 |                 0.33 |                   -2.46 |
-|             20 |      197 |          50.25 |                 4.67 |                    0.03 |
-|             60 |      197 |          50.25 |                14.71 |                    0.04 |
+|              5 |      198 |          37.37 |                -0.91 |                   -2.91 |
+|             10 |      198 |          42.93 |                 0.39 |                   -2.38 |
+|             20 |      198 |          50.51 |                 4.72 |                    0.09 |
+|             60 |      198 |          50    |                14.54 |                   -0.07 |
