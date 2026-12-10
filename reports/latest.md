@@ -1,6 +1,6 @@
-# AI-VCP Taiwan — 20261209
+# AI-VCP Taiwan — 20261210
 
-- Stocks evaluated: **1978**
+- Stocks evaluated: **1976**
 - Confirmed VCP breakouts: **0**
 - VCP watchlist: **0**
 - Relative strength is measured against ^TWII over 63 sessions.
