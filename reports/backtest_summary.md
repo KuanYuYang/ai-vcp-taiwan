@@ -2,7 +2,7 @@
 
 - Signals: **209**
 - Stocks scanned: **1974**
-- Elapsed: **12.3 seconds**
+- Elapsed: **11.5 seconds**
 - Estimated round-trip cost: **0.785%**
 - Entry: next trading session open. Exit: close after the stated horizon.
 - This is an event study, not a portfolio backtest; survivorship bias remains.
